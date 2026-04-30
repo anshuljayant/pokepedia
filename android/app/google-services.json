@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "964376246356",
+    "project_id": "pokepedia-ef84f",
+    "storage_bucket": "pokepedia-ef84f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964376246356:android:189177b44fa59db54495c1",
+        "android_client_info": {
+          "package_name": "com.example.pokepedia_v1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkvlZ_zCvEQX2cxWoMgbF_h54jhhlu-SU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
